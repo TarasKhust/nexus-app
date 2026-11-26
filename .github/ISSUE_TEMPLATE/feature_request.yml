@@ -1,0 +1,21 @@
+name: Feature request
+description: An idea for something Nexus could do.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not paste API keys, tokens or private file paths here. This tracker is public.
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like Nexus to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why do you need it?
+      description: What you are trying to do, and what gets in the way today.
+    validations:
+      required: true
